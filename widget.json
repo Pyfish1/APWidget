@@ -1,0 +1,16 @@
+{
+  "formatVersion": 2,
+  "id": "com.github.Pyfish1.APWidget",
+  "name": "APWidget",
+  "version": "1.0.0",
+  "runtimeVersion": "1.0",
+  "entry": "main.jsx",
+  "supportedFamilies": [
+    "systemMedium"
+  ],
+  "permissions": ["network", "storage"],
+  "networkDomains": ["raw.githubusercontent.com"],
+  "plugins": [],
+  "actions": [],
+  "controls": []
+}
