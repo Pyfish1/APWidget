@@ -1,6 +1,6 @@
 <div align="center">
   <h1>APWidget</h1>
-  <p><strong>A desktop widget that shows your next APU classes, with the time and room for each one.</strong></p>
+  <p><strong>A simple widget that shows your next APU classes, with the time and room for each one.</strong></p>
   <p>
     <a href="#features">Features</a>
     &nbsp;|&nbsp;
